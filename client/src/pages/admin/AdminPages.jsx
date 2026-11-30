@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react';
 import api from '../../services/api';
 import Icon from '../../components/Icon';
 import { useAuth } from '../../context/AuthContext';
-import { uploadWithProgress } from '../../services/api';
 
 function useLoad(path, params) {
   const paramsKey = JSON.stringify(params || {});
