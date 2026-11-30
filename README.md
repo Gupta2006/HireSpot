@@ -1,159 +1,179 @@
+# HireSpot – Job Portal & Applicant Tracking System
 
 <div align="center">
-# HireSpot
+
 ### Find the Right Opportunity. Make the Next Move.
 
-**A Job Portal & Applicant Tracking System**
+A modern job portal connecting talented candidates with recruiters through a simple and efficient recruitment platform.
 
-A platform connecting talented candidates with the right career opportunities while helping recruiters manage the hiring process efficiently.
+![Project Status](https://img.shields.io/badge/Project-Academic%20Project-17324D?style=for-the-badge)
+![Frontend](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Backend](https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-D6A85F?style=for-the-badge)
 
-<br/>
-
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Express](https://img.shields.io/badge/Express.js-5-000000?style=flat&logo=express&logoColor=white)](https://expressjs.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![Cloudinary](https://img.shields.io/badge/Cloudinary-File_Storage-3448C5?style=flat&logo=cloudinary&logoColor=white)](https://cloudinary.com/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-
-<br/>
-
-**Developed as a collaborative full-stack web development project.**
+[Features](#-key-features) • [Technology Stack](#-technology-stack) • [Installation](#-installation-and-setup) • [Team](#-team-members)
 
 </div>
 
 ---
 
-## About the Project
+## 📌 About the Project
 
-**HireSpot** is a full-stack job portal and applicant tracking system designed to simplify the recruitment process by bringing candidates, recruiters, and administrators together on a single platform.
+**HireSpot** is a full-stack Job Portal and Applicant Tracking System designed to simplify the recruitment process by connecting job seekers with recruiters on a single platform.
 
-Candidates can explore job opportunities, create professional profiles, upload resumes, apply for jobs, and track their application status.
+The platform provides separate functionalities for candidates and recruiters, making it easier to discover job opportunities, manage job postings, and handle applications.
 
-Recruiters can create and manage job postings, view applicants, access candidate resumes, and manage the recruitment process.
+Candidates can explore available jobs, create professional profiles, upload resumes, apply for suitable positions, and track their application progress.
 
-Administrators can manage users, review job postings, monitor platform activity, and access dashboard analytics.
+Recruiters can create and manage job postings, view applicants, access candidate information, and manage recruitment activities.
 
-The project focuses on implementing practical full-stack web development concepts, including authentication, REST APIs, database management, file uploads, and role-based access control.
+HireSpot focuses on practical implementation of full-stack web development concepts, including frontend development, backend APIs, authentication, authorization, and cloud-based file storage.
 
-## Key Features
+## ✨ Key Features
 
-### 1. Candidate Module
-- Candidate registration and login.
-- Browse and search available job opportunities.
-- Filter jobs based on different criteria.
+### 👨‍💻 Candidate Module
+
+- User registration and secure login.
+- Browse available job opportunities.
+- Search and filter jobs.
 - View detailed job descriptions.
-- Apply for jobs with resume uploads.
-- Save jobs for future reference.
+- Apply for jobs.
+- Upload and manage resumes.
 - Create and update candidate profiles.
-- Manage personal details, education, skills, and experience.
-- Upload and manage profile pictures.
-- Track submitted applications and their status.
+- Manage personal information, education, skills, and experience.
+- Upload and update profile pictures.
+- Save jobs for future reference.
+- Track submitted applications.
+- View application status.
 
-### 2. Recruiter Module
+### 🏢 Recruiter Module
+
 - Recruiter registration and login.
 - Manage company profile information.
 - Create and publish job postings.
-- Edit and manage existing job listings.
-- Close or delete job postings.
-- View all jobs posted by the recruiter.
+- Edit existing job listings.
+- Manage and close job postings.
+- View all posted jobs.
 - Access recruiter dashboard statistics.
-- View candidates who applied for a particular job.
-- Access candidate application details and resumes.
+- View candidates who applied for specific jobs.
+- Access candidate application details.
+- View candidate resumes.
 - Update application stages.
 - Add notes to applications.
 
-### 3. Admin Module
-- Admin authentication.
-- Admin dashboard with platform statistics.
-- View and manage registered users.
-- View individual user information.
-- Activate or block eligible user accounts.
-- Review job postings.
-- Approve or reject job postings.
-- Close job postings.
-- View platform analytics.
-- Manage admin profile information.
+### 🔐 Authentication & Security
 
-### 4. Additional Features
 - JWT-based authentication.
-- Password hashing using bcrypt.
+- Password hashing using bcryptjs.
 - Role-based access control.
-- RESTful API architecture.
-- MongoDB database integration.
-- Cloudinary file storage.
-- Resume and profile picture management.
-- Form validation and error handling.
-- Responsive user interface.
-- Node.js core module demonstrations.
+- Protected backend routes.
+- Environment-based configuration.
+- Backend validation and error handling.
+
+### ☁️ File Management
+
+- Cloudinary integration for cloud-based file storage.
+- Resume upload and management.
+- Profile picture upload and management.
+- Backend file processing using Multer.
 
 ---
 
-## Technology Stack
+## 🖥️ Application Preview
+
+The following sections are intended for screenshots of the actual HireSpot application.
+
+**1. Landing Page**
+
+![HireSpot Landing Page](docs/images/landing-page.png)
+
+**2. Candidate Dashboard**
+
+![Candidate Dashboard](docs/images/candidate-dashboard.png)
+
+**3. Recruiter Dashboard**
+
+![Recruiter Dashboard](docs/images/recruiter-dashboard.png)
+
+**4. Job Listings**
+
+![Job Listings](docs/images/job-listings.png)
+
+**5. Application Management**
+
+![Application Management](docs/images/application-management.png)
+
+> Add your actual screenshots inside `docs/images/` using the filenames above. GitHub will automatically display them when the files are uploaded.
+
+---
+
+## 🛠️ Technology Stack
 
 | Category | Technologies |
 |---|---|
-| Frontend | React.js 19 |
+| Frontend | React.js |
 | Programming Language | JavaScript (ES6+) |
-| Styling | Tailwind CSS 4, CSS |
-| Routing | React Router 7 |
-| Build Tool | Vite 7 |
+| Styling | Tailwind CSS, CSS |
+| Routing | React Router |
+| Build Tool | Vite |
 | Backend | Node.js |
-| Backend Framework | Express.js 5 |
-| Database | MongoDB |
-| ODM | Mongoose |
+| Backend Framework | Express.js |
 | Authentication | JSON Web Token (JWT) |
 | Password Security | bcryptjs |
 | File Upload | Multer |
 | Cloud Storage | Cloudinary |
+| API Security | Helmet, CORS |
 | API Validation | express-validator |
-| Security | Helmet, CORS |
-| Testing | Vitest, React Testing Library, Node.js Test Runner |
-| API Testing | Postman |
-| Version Control | Git and GitHub |
+| API Testing | As implemented in the project |
 
 ---
 
-## Project Architecture
+## 🏗️ Project Architecture
 
 HireSpot follows a client-server architecture.
 
-**Frontend (React)**
+### Architecture Overview
 
-Handles the user interface, navigation, forms, dashboards, and communication with backend APIs.
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
 
-**Backend (Node.js + Express)**
+    B --> C[Node.js and Express Backend]
 
-Handles authentication, business logic, API requests, authorization, database operations, and file uploads.
+    C --> D[Authentication and Authorization]
+    C --> E[Application Logic]
+    C --> F[API Routes]
 
-**Database (MongoDB)**
+    E --> G[Application Data]
+    E --> H[Cloudinary]
 
-Stores application data, including users, profiles, jobs, and applications.
+    H --> I[Resume Storage]
+    H --> J[Profile Picture Storage]
 
-**Cloudinary**
-
-Stores uploaded resumes and profile pictures.
-
-### Application Flow
-
-```text
-                 HIRESPOT
-                    |
-          +---------+---------+
-          |                   |
-       Frontend             Backend
-       (React)          (Node.js + Express)
-                              |
-                    +---------+---------+
-                    |         |         |
-                 MongoDB   Cloudinary   JWT
-                    |         |         |
-                 Database   Files    Authentication
+    D --> K[JWT Authentication]
 ```
+
+### Main Components
+
+**Frontend – React.js**
+
+Responsible for the user interface, navigation, forms, dashboards, and communication with backend APIs.
+
+**Backend – Node.js and Express.js**
+
+Handles API requests, authentication, authorization, application logic, and file-upload operations.
+
+**Authentication – JWT**
+
+Manages user authentication and protects restricted routes.
+
+**Cloudinary – Cloud Storage**
+
+Handles resume and profile-picture storage.
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 HireSpot/
@@ -167,7 +187,6 @@ HireSpot/
 │   │   ├── hooks/
 │   │   ├── layouts/
 │   │   ├── pages/
-│   │   │   ├── admin/
 │   │   │   ├── candidate/
 │   │   │   └── recruiter/
 │   │   │
@@ -182,9 +201,6 @@ HireSpot/
 ├── server/
 │   ├── config/
 │   ├── controllers/
-│   ├── data/
-│   ├── demos/
-│   ├── events/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
@@ -194,99 +210,71 @@ HireSpot/
 │   ├── server.js
 │   └── package.json
 │
-├── HireSpot.postman_collection.json
+├── docs/
+│   └── images/
+│
 ├── .gitignore
 └── README.md
 ```
 
-### Folder Description
-
-| Folder | Purpose |
-|---|---|
-| client | React frontend application |
-| assets | Images and other frontend assets |
-| components | Reusable UI components |
-| context | Authentication and shared application context |
-| hooks | Custom React hooks |
-| layouts | Application layouts |
-| pages | Candidate, recruiter, and admin pages |
-| services | API communication and utility services |
-| server | Express backend application |
-| config | Database configuration |
-| controllers | Backend request handling and business logic |
-| models | MongoDB database models |
-| routes | Backend API route definitions |
-| middleware | Authentication, authorization, uploads, and error handling |
-| scripts | Admin setup and verification scripts |
-| demos | Node.js core module demonstrations |
-| events | EventEmitter implementation |
-| utils | Utility functions |
-| data | Local data used by demonstration modules |
+*Note: This is a simplified representation of the main project directories.*
 
 ---
 
-## Database and File Storage
+## 🔄 How HireSpot Works
 
-### MongoDB
+The application provides a straightforward recruitment workflow.
 
-MongoDB is used as the primary database for storing application information.
+```mermaid
+flowchart TD
+    A[User Visits HireSpot] --> B{Choose Account Type}
 
-The project uses Mongoose to define schemas and interact with MongoDB.
+    B --> C[Candidate]
+    B --> D[Recruiter]
 
-Main database models include:
+    C --> E[Register or Login]
+    D --> F[Register or Login]
 
-- **User:** Stores user account details, login credentials, roles, and account status.
-- **Profile:** Stores candidate and recruiter profile information.
-- **Job:** Stores job descriptions, requirements, recruiter information, and job status.
-- **Application:** Stores candidate applications, application stages, and recruiter notes.
+    E --> G[Explore Job Opportunities]
+    G --> H[View Job Details]
+    H --> I[Apply for Job]
+    I --> J[Upload Resume]
+    J --> K[Track Application]
 
-### Cloudinary
+    F --> L[Recruiter Dashboard]
+    L --> M[Create Job Posting]
+    M --> N[Manage Job Listings]
+    N --> O[View Applicants]
+    O --> P[Review Candidate Profiles]
+    P --> Q[Update Application Status]
+```
 
-Cloudinary is used for cloud-based file storage.
+### Application Stages
 
-It handles:
+The recruitment process supports the following application stages:
 
-- Resume uploads.
-- Profile picture uploads.
-- File storage and retrieval.
-
-The backend uses Multer to process uploaded files before sending them to Cloudinary.
-
-### Authentication and Security
-
-**JWT (JSON Web Token)**
-
-Used to authenticate users and protect restricted API routes.
-
-**bcryptjs**
-
-Used to hash passwords before storing them in the database.
-
-**Role-Based Access Control**
-
-Ensures that candidates, recruiters, and administrators can access only the routes permitted for their roles.
-
-**Helmet and CORS**
-
-Used for additional HTTP security headers and cross-origin request configuration.
+1. Applied
+2. Shortlisted
+3. Interview
+4. Offered
+5. Rejected
 
 ---
 
-## Installation and Setup
+## 🔑 Installation and Setup
 
-Follow these steps to run HireSpot locally.
+Follow the steps below to run HireSpot on your local machine.
 
 ### Prerequisites
 
 Make sure you have installed:
 
-- Node.js (20 or newer recommended)
+- Node.js
 - npm
-- MongoDB or MongoDB Atlas account
 - Cloudinary account
-- Git
+- Visual Studio Code (recommended)
 
-Verify Node.js and npm:
+Check your Node.js and npm versions:
 
 ```bash
 node --version
@@ -313,7 +301,7 @@ Navigate to the server directory:
 cd server
 ```
 
-Install dependencies:
+Install the required dependencies:
 
 ```bash
 npm install
@@ -323,12 +311,10 @@ npm install
 
 Create a `.env` file inside the `server` directory.
 
-Add the following configuration:
+Add the required configuration:
 
 ```env
 PORT=5000
-
-MONGODB_URI=your_mongodb_connection_string
 
 JWT_SECRET=your_secret_key
 
@@ -337,24 +323,21 @@ CLIENT_URL=http://localhost:5173
 CLOUDINARY_CLOUD_NAME=your_cloud_name
 CLOUDINARY_API_KEY=your_api_key
 CLOUDINARY_API_SECRET=your_api_secret
-
-ADMIN_EMAIL=your_admin_email
-ADMIN_PASSWORD=your_admin_password
 ```
 
 Replace the placeholder values with your actual credentials.
 
-**Important:** Never upload your `.env` file or expose your private credentials on GitHub.
+**Important:** Never upload your `.env` file or expose private credentials on GitHub.
 
-### Step 4: Start the Backend Server
+### Step 4: Start the Backend
 
-From the server directory:
+Inside the `server` directory, run:
 
 ```bash
 npm run dev
 ```
 
-The backend server runs on:
+The backend will generally run at:
 
 ```text
 http://localhost:5000
@@ -362,13 +345,13 @@ http://localhost:5000
 
 ### Step 5: Frontend Setup
 
-Open another terminal and navigate to the client directory:
+Open a new terminal and navigate to the client directory:
 
 ```bash
 cd client
 ```
 
-Install dependencies:
+Install frontend dependencies:
 
 ```bash
 npm install
@@ -380,7 +363,7 @@ npm install
 npm run dev
 ```
 
-Open the local URL displayed in the terminal.
+Open the local URL displayed in your terminal.
 
 Usually:
 
@@ -388,128 +371,32 @@ Usually:
 http://localhost:5173
 ```
 
-The frontend communicates with the backend through the configured Vite API proxy.
+Your HireSpot application should now be running locally.
 
 ---
 
-## API Endpoints
+## 🔌 Backend API Overview
 
-All backend API routes are prefixed with `/api`.
+The backend follows a RESTful API architecture.
 
-### Authentication
+The following are the main API functional areas:
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | /api/auth/register | Register a new user |
-| POST | /api/auth/login | Authenticate user |
+| Module | Functionality |
+|---|---|
+| Authentication | Registration and login |
+| Jobs | Create, view, update and manage job postings |
+| Applications | Submit and manage job applications |
+| Candidate Profile | Manage candidate information |
+| Recruiter Profile | Manage recruiter information |
+| File Management | Resume and profile-picture uploads |
 
-### Jobs
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | /api/jobs | Search available jobs |
-| GET | /api/jobs/:id | Get job details |
-| POST | /api/jobs | Create a job |
-| GET | /api/jobs/mine | Get recruiter's jobs |
-| GET | /api/jobs/mine/stats | Get recruiter statistics |
-| PATCH | /api/jobs/:id | Update a job |
-| PATCH | /api/jobs/:id/close | Close a job |
-| DELETE | /api/jobs/:id | Delete a job |
-| GET | /api/jobs/:id/applicants | View job applicants |
-
-### Applications
-
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | /api/applications | Apply for a job |
-| GET | /api/applications/me | Get candidate applications |
-| PATCH | /api/applications/:id/stage | Update application stage |
-| POST | /api/applications/:id/notes | Add application notes |
-
-### Profile
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | /api/profile/me | Get candidate profile |
-| PUT | /api/profile/me | Update candidate profile |
-| GET | /api/profile/recruiter/me | Get recruiter profile |
-| PUT | /api/profile/recruiter/me | Update recruiter profile |
-| GET | /api/profile/saved | Get saved jobs |
-| POST | /api/profile/saved/:jobId | Save a job |
-| DELETE | /api/profile/saved/:jobId | Remove a saved job |
-
-### File Management
-
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | /api/uploads/resume | Upload resume |
-| POST | /api/uploads/profile-picture | Upload profile picture |
-| DELETE | /api/uploads/profile-picture | Remove profile picture |
-| GET | /api/files/:id | Access an authorized resume |
-| DELETE | /api/files/:id | Remove resume |
-
-### Admin
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | /api/admin/dashboard | Admin dashboard |
-| GET | /api/admin/profile/me | Get admin profile |
-| PUT | /api/admin/profile/me | Update admin profile |
-| GET | /api/admin/users | List users |
-| GET | /api/admin/users/:id | Get user details |
-| PATCH | /api/admin/users/:id/status | Update user status |
-| GET | /api/admin/jobs | List jobs |
-| PATCH | /api/admin/jobs/:id/approve | Approve job |
-| PATCH | /api/admin/jobs/:id/reject | Reject job |
-| PATCH | /api/admin/jobs/:id/close | Close job |
-| GET | /api/admin/analytics | Platform analytics |
-
-**Note:** Protected endpoints require a valid JWT authentication token and appropriate user permissions.
+Protected endpoints use authentication and authorization middleware to restrict access based on user roles.
 
 ---
 
-## Job Application Workflow
+## 🧪 Testing and Development
 
-The main recruitment workflow is:
-
-1. Recruiter registers and creates a job posting.
-2. The job goes through the configured job review process.
-3. Approved jobs become available to candidates.
-4. Candidates browse and apply for suitable jobs.
-5. Recruiters view the submitted applications.
-6. Recruiters review candidate details and resumes.
-7. Application stages are updated as the recruitment process progresses.
-
-### Application Stages
-
-- Applied
-- Shortlisted
-- Interview
-- Offered
-- Rejected
-
----
-
-## Admin Configuration
-
-The project includes an admin bootstrap script.
-
-To create or initialize the admin account:
-
-Configure `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `server/.env`.
-
-Then run:
-
-```bash
-cd server
-npm run bootstrap:admin
-```
-
-Use the configured credentials to access the admin area.
-
----
-
-## Testing and Development Commands
+HireSpot includes separate frontend and backend development environments.
 
 ### Frontend Commands
 
@@ -517,11 +404,12 @@ Run these commands inside the `client` directory.
 
 | Command | Description |
 |---|---|
+| `npm install` | Install dependencies |
 | `npm run dev` | Start development server |
-| `npm run build` | Create production build |
+| `npm run build` | Generate production build |
 | `npm run preview` | Preview production build |
-| `npm test` | Run frontend tests |
-| `npm run lint` | Run ESLint |
+| `npm test` | Run tests, if configured |
+| `npm run lint` | Run linting, if configured |
 
 ### Backend Commands
 
@@ -529,78 +417,56 @@ Run these commands inside the `server` directory.
 
 | Command | Description |
 |---|---|
+| `npm install` | Install dependencies |
 | `npm start` | Start backend server |
-| `npm run dev` | Start server in watch mode |
-| `npm test` | Run backend tests |
-| `npm run lint` | Run ESLint |
-| `npm run demo:core` | Run Node.js core module demonstrations |
-| `npm run verify:cloudinary` | Verify Cloudinary configuration |
-| `npm run verify:integration` | Run integration verification |
-| `npm run bootstrap:admin` | Initialize admin account |
-
-### Postman API Testing
-
-A Postman collection is included in the repository:
-
-`HireSpot.postman_collection.json`
-
-Steps:
-
-1. Download and install Postman.
-2. Open Postman.
-3. Import the `HireSpot.postman_collection.json` file.
-4. Start the backend server.
-5. Configure the required collection variables.
-6. Register or log in to obtain an authentication token.
-7. Test the available API endpoints.
+| `npm run dev` | Start server in development mode |
+| `npm test` | Run tests, if configured |
 
 ---
 
-## Team Members
+## 👥 Team Members
 
-HireSpot was developed collaboratively by the following team members:
+HireSpot was developed collaboratively as a team project.
 
 | S.No. | Team Member | GitHub Branch |
 |---|---|---|
-| 1 | Naman Gupta | Naman |
-| 2 | Keshav | Keshav |
-| 3 | Parampreet | Parampreet |
-| 4 | Sandeep | sandeep |
+| 1 | Naman Gupta | `Naman` |
+| 2 | Keshav | `Keshav` |
+| 3 | Parampreet | `Parampreet` |
+| 4 | Sandeep | `sandeep` |
 
 ### Collaboration
 
-The project uses Git and GitHub for collaborative development and version control.
-
-Each team member works through an individual development branch, helping maintain organized code changes and collaboration.
+The project was developed through collaborative contributions, with team members working on different parts of the application.
 
 **GitHub Repository:**  
-[https://github.com/Gupta2006/HireSpot](https://github.com/Gupta2006/HireSpot)
+[HireSpot – GitHub Repository](https://github.com/Gupta2006/HireSpot)
 
 ---
 
-## Future Enhancements
+## 🚀 Future Enhancements
 
 Potential improvements for future versions include:
 
+- Improved job recommendation functionality.
+- Enhanced job search and filtering.
 - Email notifications for application updates.
-- Advanced job recommendation functionality.
-- Improved search and filtering.
-- Enhanced application analytics.
+- Improved recruiter analytics.
 - Additional automated testing.
-- Deployment and production configuration.
+- Further UI and performance improvements.
 
 ---
 
-## Security
+## 🔒 Security Considerations
 
-- Passwords are stored using secure hashing.
+- Passwords are hashed before storage.
 - JWT authentication protects restricted routes.
 - Role-based authorization controls access.
-- Backend credentials are maintained in environment variables.
-- Cloudinary credentials are kept on the server.
-- Uploaded files are processed through backend upload middleware.
+- Sensitive credentials are maintained in environment variables.
+- Cloudinary credentials are kept on the backend.
+- Uploaded files are processed through backend middleware.
 
-Never commit `.env` files, private credentials, or sensitive user information to the repository.
+**Never commit `.env` files, private credentials, or sensitive user information to the repository.**
 
 ---
 
@@ -608,14 +474,12 @@ Never commit `.env` files, private credentials, or sensitive user information to
 
 ## HireSpot
 
-**Connecting Talent with Opportunities.**
+### Connecting Talent with Opportunities.
 
-Built with React, Node.js, Express, MongoDB, and Cloudinary.
-
-<br/>
+Built with dedication by **Team HireSpot**.
 
 ⭐ If you find this project interesting, consider giving the repository a star!
 
-**Developed by Team HireSpot**
+[GitHub Repository](https://github.com/Gupta2006/HireSpot)
 
 </div>
